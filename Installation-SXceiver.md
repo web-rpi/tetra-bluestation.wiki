@@ -27,6 +27,6 @@ sudo ldconfig
 
 ## Test the installation
 ```bash
-SoapySDRUtil --probe
+SoapySDRUtil --probe=driver=sx
 ```
 
