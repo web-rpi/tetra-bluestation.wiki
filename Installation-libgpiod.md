@@ -29,9 +29,14 @@ sudo apt update -y
 apt-cache madison libgpiod-dev
 ```
 
-## Install libgpiod-dev v1.x explicitly
+## Install libgpiod-dev v1.6.2-1 explicitly
 ```bash
 sudo apt install libgpiod-dev=1.6.2-1 -y
+```
+
+If the installation of version 1.6.2-1 fails, version 1.6.3-1+b3 can also be used. 
+```bash
+sudo apt install libgpiod-dev=1.6.3-1+b3 -y
 ```
 
 ## Prevent automatic upgrades
